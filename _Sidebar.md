@@ -18,6 +18,6 @@
 
 <h1> 4️⃣ 4주 </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌐  </a> </li>
+        <li><a href="https://velog.io/write?id=73054df2-733e-4084-992d-63cf890503f7"> 🌐  </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EC%9D%98-%EC%83%81%ED%83%9C"> 🤖   </a> </li>
     </ul>
