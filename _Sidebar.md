@@ -1,18 +1,19 @@
 <h1> 1️⃣ 1주차 </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌐  </a> </li>
+
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%B5%EC%8B%A0%EA%B3%BC-%EC%86%8C%EC%BC%93"> 🌐 네트워크 통신과 소켓  </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EC%99%80-XML-%EC%9D%98-%EC%B0%A8%EC%9D%B4"> 🤖 Compose 와 XML 의 차이  </a> </li>
     </ul>
 
 <h1> 2️⃣ 2주 </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌐  </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-%EC%86%8C%EC%BC%93%ED%86%B5%EC%8B%A0-%EA%B5%AC%ED%98%84-%EB%B0%8F-TCP-UDP"> 🌐 소켓통신 구현 및 TCP UDP </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EC%9D%98-%EC%83%81%ED%83%9C"> 🤖 Compose 의 상태  </a> </li>
     </ul>
 
 <h1> 3️⃣ 3주 </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌐  </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-UDP%EB%8A%94-TCP%EC%97%90-%EB%B9%84%ED%95%B4-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B9%A0%EB%A5%BC%EA%B9%8C%3F"> 🌐 UDP는 TCP에 비해 얼마나 빠를까? </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EB%84%A4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98"> 🤖 Compose 네비게이션  </a> </li>
     </ul>
 
