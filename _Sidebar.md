@@ -13,7 +13,7 @@
 <h1> 3️⃣ 3주 </h1>
     <ul>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌐  </a> </li>
-        <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EC%9D%98-%EC%83%81%ED%83%9C"> 🤖   </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EB%84%A4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98"> 🤖 Compose 네비게이션  </a> </li>
     </ul>
 
 <h1> 4️⃣ 4주 </h1>
