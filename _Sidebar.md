@@ -19,5 +19,5 @@
 <h1> 4️⃣ 4주 </h1>
     <ul>
         <li><a href=""> 🌐  </a> </li>
-        <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EC%9D%98-%EC%83%81%ED%83%9C"> 🤖   </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%EC%BB%B4%ED%8F%AC%EC%A6%88-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98"> 🤖 컴포즈 애니메이션 </a> </li>
     </ul>
