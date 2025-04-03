@@ -22,3 +22,10 @@
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/%EC%BB%B4%ED%8F%AC%EC%A6%88-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98"> 🤖 Compose 애니메이션 </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/%EA%B3%A0%EB%A0%A4%ED%95%B4%EB%B3%BC-%EB%A7%8C%ED%95%9C-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%ED%9A%A8%EA%B3%BC"> 🤖 고려해볼만한 애니메이션 효과 </a> </li>
     </ul>
+
+<h1> 4️⃣ 5주 </h1>
+    <ul>
+        <li><a href=""> 🌐 5주차 </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EA%B6%8C%ED%95%9C-%EC%9A%94%EC%B2%AD-by-accompanist"> 🤖 Compose 권한요청 </a> </li>
+        <li><a href=""> 🤖 Compose 센서 </a> </li>
+    </ul>
