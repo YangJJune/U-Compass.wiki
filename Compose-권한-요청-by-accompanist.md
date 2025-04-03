@@ -285,3 +285,36 @@ val cameraPermissionState = rememberPermissionState(
 처음 거부한 경우에는 `shouldShowRationale()` 을 통해서 권한이 필요한 이유를 설명하고 다시 서비스 내에서 권한 허용 팝업을 호출할 수 있습니다.
 
 하지만 그 이상 거부했을 경우(`shouldShowRationale()` 을 실행했음에도 불구하고 거부했을 경우), 사용자를 앱 설정으로 이동시켜 수동으로 권한을 허용하도록 안내해야 합니다.
+
+```kotlin
+var showRationale by remember { mutableStateOf(false) }
+  
+// 최초 요청이거나 , shouldShowRationale 도 거절한 경우
+if(!multiplePermissionsState.allPermissionsGranted &&
+   !multiplePermissionsState.shouldShowRationale) {
+   
+   // 2번 이상 거절
+   if (showRationale) {
+        Text("[2회 거절] 권한이 필요합니다. 앱 설정에서 권한을 허용해주세요.")
+        Button(onClick = {
+            val intent = Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS).apply {
+                data = Uri.fromParts("package", context.packageName, null)
+            }
+            context.startActivity(intent)
+        }) {
+            Text("설정으로 이동")
+        }
+        
+    // 최초 요청
+    } else {
+        Text("최초 요청")
+        Button(onClick = {
+            multiplePermissionsState.launchMultiplePermissionRequest()
+            showRationale = true
+        }) {
+            Text("권한 요청하기")
+        }
+    }
+}
+  
+```
