@@ -25,7 +25,7 @@
 
 <h1> 4️⃣ 5주 </h1>
     <ul>
-        <li><a href=""> 🌐 5주차 </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-%ED%8C%A8%ED%82%B7-%EC%86%90%EC%8B%A4%EC%9D%98-%EA%B4%80%EB%A6%AC%EC%99%80-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC"> 🌐 패킷 손실의 관리와 메모리에 대하여 </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EA%B6%8C%ED%95%9C-%EC%9A%94%EC%B2%AD-by-accompanist"> 🤖 Compose 권한요청 </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-Sensor-(%EC%9E%91%EC%84%B1%EC%A4%91...)"> 🤖 Compose 센서 </a> </li>
     </ul>
