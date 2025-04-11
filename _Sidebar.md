@@ -29,3 +29,10 @@
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EA%B6%8C%ED%95%9C-%EC%9A%94%EC%B2%AD-by-accompanist"> 🤖 Compose 권한요청 </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-Sensor-(%EC%9E%91%EC%84%B1%EC%A4%91...)"> 🤖 Compose 센서 </a> </li>
     </ul>
+
+<h1> 4️⃣ 6주 </h1>
+    <ul>
+        <li><a href=""> 🌐 </a> </li>
+        <li><a href=""> 🤖 안드로이드 클린 아키텍처 </a> </li>
+        <li><a href=""> 🤖 </a> </li>
+    </ul>
