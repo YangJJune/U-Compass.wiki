@@ -33,6 +33,5 @@
 <h1> 4️⃣ 6주 </h1>
     <ul>
         <li><a href=""> 🌐 </a> </li>
-        <li><a href=""> 🤖 안드로이드 클린 아키텍처 </a> </li>
-        <li><a href=""> 🤖 </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A6%B0-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98"> 🤖 안드로이드 클린 아키텍처 </a> </li>
     </ul>
