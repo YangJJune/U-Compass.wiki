@@ -35,3 +35,8 @@
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%A0%ED%8F%B4%EB%A1%9C%EC%A7%80%EC%99%80-ThreadPool%EC%9D%98-%EA%B4%80%EB%A6%AC"> 🌐 네트워크 토폴로지와 ThreadPool의 관리 </a> </li>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A6%B0-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98"> 🤖 안드로이드 클린 아키텍처 </a> </li>
     </ul>
+<h1> 4️⃣ 7주 </h1>
+    <ul>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-Multiplexing---NonBlocking-IO---%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%A1%B0%EC%82%AC"> 🌐 Multiplexing NonBlocking IO 네트워크 아키텍처 조사 </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A6%B0-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98"> 🤖  </a> </li>
+    </ul>
