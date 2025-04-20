@@ -74,10 +74,6 @@ val context = LocalContext.current
 
 # Wifi
 
-## FingerPrint
-
-- 미리 여러 장소에 대한 데이터를 저장해야
-
 ## 삼변측위
 
 - Wi-Fi RTT (Round-Trip-Time) API 가 제공하는 Wi-Fi 위치 기능을 사용하여 주변의 RTT 지원 Wi-Fi 에 액세스해서 해당 기기와의 거리를 측정 가능하다.
@@ -301,38 +297,32 @@ val rttCapableAps = scanResults.filter { it.is80211mcResponder }
     ```
     
     - Location Callback 이 성공적으로 호출되었으면 current 좌표가 정상적으로 업데이트 됨 (실외 GPS 기반 기준)
-- 가속도 기반 걸음 수 측정
+
+- 센서 기반 걸음 수 측정
+```kotlin
+override fun onSensorChanged(event: SensorEvent) {
+		when (event.sensor.type) {
+				Sensor.TYPE_STEP_COUNTER -> {
+		        val steps = event.values[0].toLong()
+		        
+            stepCount++ // 세션 내 걸음 수만 증가
+            logMessages = addLogMessage(logMessages) { "걸음 감지 (카운터): $stepCount" }
+            
+            // 위치 업데이트
+            updatePositionWithINS(
+                currentAzimuth,
+                stepLength,
+                currentLatitude,
+                currentLongitude
+            ) { lat, lng ->
+                currentLatitude = lat
+                currentLongitude = lng
+            }
+		    }
+		}
+}
+```
     
-    ```kotlin
-    private fun detectStep(
-        accelValues: FloatArray,
-        lastUpdateTime: Long,
-        onStep: (Boolean) -> Unit
-    ) {
-        val now = System.currentTimeMillis()
-        
-        // 가속도 크기 계산
-        val magnitude = sqrt(
-            accelValues[0].toDouble().pow(2) +
-            accelValues[1].toDouble().pow(2) +
-            accelValues[2].toDouble().pow(2)
-        ).toFloat()
-        
-        // 임계값 및 쿨다운 시간 설정
-        val threshold = 11.5f  // 걸음 감지 임계값 (중력 가속도 포함)
-        val cooldownMs = 400   // 최소 걸음 간격 (ms)
-        
-        // 걸음 감지 로직
-        val timeDiff = now - lastUpdateTime
-        if (magnitude > threshold && timeDiff > cooldownMs) {
-            onStep(true)
-        } else {
-            onStep(false)
-        }
-    }
-    ```
-    
-    - 가속도 크기 계산 → 제한 조건 적용(중력 가속도, 최소 걸음 간격시간) → true or false
 - 기기 방위각 계산
     
     ```kotlin
@@ -436,7 +426,16 @@ val rttCapableAps = scanResults.filter { it.is80211mcResponder }
         onUpdate(newLat, newLng)
     }
     ```
-    
+
+### 한계점 및 제한사항
+최초의 GPS 좌표를 기반으로 기기의 **방향** 과 **걸음** 에 기반해 위치 좌표를 업데이트함.
+- 방향 문제: 사용자가 앞으로 걷고 있더라도, 기기가 정확히 앞 방향을 바라보지 않고, 옆이나 뒤를 바라보고 있다면 실제 걸음 방향은 옆이나 뒤를 향해 가고 있다고 인식하게 됨.
+ - GPS 를 끄고 있고, 의존하는 것은 기기의 각센서와 자기장 센서 이므로 이에 대한 해결책은 **사용자가 핸드폰을 똑바로 앞으로 향하도록 기대하는 것** 으로 추정..
+- 걸음 문제: 사용자의 걸음 수만 인식할 수 있음. -> 실제 걸음 수에 따른 이동거리(걸음 수 * 보폭) 은 사용자마다 다를 것임.
+ - 의존하는 것은 내장된 사용자의 걸음 수 센서이므로 사용자마다 적용하는 보폭 거리를 적용할 수 있도록 한다면 사용자 간 보폭 차이를 줄일 수 있음.
+- 오차 누적(Drift) 문제 : 
+ - 실내에서는 GPS 좌표가 적합한 위치인지, INS 로 업데이트된 위치좌표가 적합한 위치인지 파악 불가능
+ - 사용자가 실내에서는 INS 시스템을 쓰도록하고, 외부에서는 GPS 를 쓰도록 사용자에게 맡겨야할 듯함.
 
 ---
 
