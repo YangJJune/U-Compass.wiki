@@ -38,5 +38,5 @@
 <h1> 4️⃣ 7주 </h1>
     <ul>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-Multiplexing---NonBlocking-IO---%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%A1%B0%EC%82%AC"> 🌐 Multiplexing NonBlocking IO 네트워크 아키텍처 조사 </a> </li>
-        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%81%B4%EB%A6%B0-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98"> 🤖  </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/Wi%E2%80%90fi-%EA%B8%B0%EB%B0%98-%EC%9C%84%EC%B9%98-%EC%B6%94%EC%A0%81-%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B3%BC-INS(%EA%B4%80%EC%84%B1-%ED%95%AD%EB%B2%95-%EC%9E%A5%EC%B9%98)"> 🤖 [실내 측위 기술] Wifi 기반 측정 방식과 INS 시스템 </a> </li>
     </ul>
