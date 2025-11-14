@@ -1,6 +1,8 @@
 
 ## MapParticipantUtil
 
+코드 위치: https://github.com/YangJJune/U-Compass/blob/dev/app/src/main/java/com/ikseong/ucompass/ui/util/MapParticipantUtil.kt
+
 위치 기반 방향 계산을 위한 유틸리티 클래스입니다. 지도상에서 참가자들의 상대적 위치와 방향을 계산합니다.
 
 ### 관련 영상
