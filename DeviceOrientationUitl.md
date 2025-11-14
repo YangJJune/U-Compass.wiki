@@ -1,6 +1,6 @@
 ## DeviceOrientationUtil
 
-코드위치: https://github.com/YangJJune/U-Compass/blob/dev/app/src/main/java/com/ikseong/ucompass/ui/util/DeviceOrientationUtil.kt
+코드 위치: https://github.com/YangJJune/U-Compass/blob/dev/app/src/main/java/com/ikseong/ucompass/ui/util/DeviceOrientationUtil.kt
 
 기기의 방향(방위각, azimuth)을 실시간으로 감지하고 관리하는 유틸리티 클래스입니다.
 
