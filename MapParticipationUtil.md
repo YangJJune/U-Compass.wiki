@@ -3,6 +3,11 @@
 
 위치 기반 방향 계산을 위한 유틸리티 클래스입니다. 지도상에서 참가자들의 상대적 위치와 방향을 계산합니다.
 
+### 관련 영상
+https://github.com/user-attachments/assets/f5f8b77b-e575-445d-ad22-0edde4b7207e
+
+https://github.com/user-attachments/assets/602bda8e-8bce-43cd-bc24-59415bed78f1
+
 ### 전체 흐름도
 
 ```
