@@ -1,3 +1,9 @@
+<h1> `Util` </h1>
+    <ul>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%B5%EC%8B%A0%EA%B3%BC-%EC%86%8C%EC%BC%93"> 🌐 네트워크 통신과 소켓  </a> </li>
+        <li><a href="https://github.com/YangJJune/U-Compass/wiki/Compose-%EC%99%80-XML-%EC%9D%98-%EC%B0%A8%EC%9D%B4"> 🤖 Compose 와 XML 의 차이  </a> </li>
+    </ul>
+
 <h1> 1️⃣ 1주차 </h1>
     <ul>
         <li><a href="https://github.com/YangJJune/U-Compass/wiki/%F0%9F%8C%90-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%B5%EC%8B%A0%EA%B3%BC-%EC%86%8C%EC%BC%93"> 🌐 네트워크 통신과 소켓  </a> </li>
